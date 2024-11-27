@@ -1,0 +1,203 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    min-height: 100vh;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+.navbar {
+    width: 250px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: #3498db;
+}
+
+.nav-buttons {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    position:fixed;
+    top:70px;
+}
+
+.nav-button {
+    background-color: #34495e;
+    color: #ecf0f1;
+    border: none;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.nav-button:hover {
+    background-color: #3498db;
+}
+
+.add-resource-btn {
+    margin-top: auto;
+    background-color: #27ae60;
+}
+
+.add-resource-btn:hover {
+    background-color: #2ecc71;
+}
+
+.content {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.heading {
+    background-color: #3498db;
+    color: #fff;
+    padding: 20px;
+    margin: -20px -20px 20px -20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.heading h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.resource {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.resource:hover {
+    transform: translateY(-5px);
+}
+
+.resource h3 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.pdf-resource, .tutorial-resource {
+    display: inline-block;
+    width: calc(33.333% - 20px);
+    margin-right: 20px;
+    vertical-align: top;
+}
+
+.pdf-download, .tutorial-link {
+    display: inline-block;
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.pdf-download:hover, .tutorial-link:hover {
+    background-color: #2980b9;
+}
+
+.pdf-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 10px;
+}
+
+/* Modal Styles */
+.modal-content {
+    background-color: #f0f4f8;
+    border-radius: 10px;
+}
+
+.modal-header {
+    background-color: #3498db;
+    color: #fff;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+.btn-close {
+    color: #fff;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.form-label {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.form-control, .form-select {
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .navbar {
+        width: 100%;
+        order: -1;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .pdf-resource, .tutorial-resource {
+        width: 100%;
+        margin-right: 0;
+    }
+}
